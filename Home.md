@@ -15,3 +15,4 @@ Welcome to the study wiki!
 * 용어2
   - 용어2-1
 # 문서 링크
+(https://github.com/vksxk12/study)
