@@ -15,4 +15,8 @@ Welcome to the study wiki!
 * 용어2
   - 용어2-1
 # 문서 링크
-(https://github.com/vksxk12/study)
+[Test](https://github.com/vksxk12/study)
+
+[미생성 문서1](https://github.com/vksxk12/study/wiki/미생성)
+
+[[미생성 문서2]]
